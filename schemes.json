@@ -1,0 +1,85 @@
+[
+  {
+    "name": "Student support scheme (demo record)",
+    "category": "Education",
+    "description": "Illustrative student-support record. This is not an actual scheme listing.",
+    "keywords": [
+      "student",
+      "students",
+      "education",
+      "scholarship",
+      "college",
+      "fees",
+      "విద్యార్థి",
+      "స్కాలర్‌షిప్",
+      "छात्र",
+      "छात्रवृत्ति"
+    ],
+    "eligibility": [
+      "Replace with exact conditions from an official department source."
+    ],
+    "documents": [
+      "Replace with the official document list."
+    ],
+    "steps": [
+      "Read official guidelines.",
+      "Check the current application window.",
+      "Apply only through the official department channel."
+    ],
+    "official_url": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "Farmer support programme (demo record)",
+    "category": "Agriculture",
+    "description": "Illustrative farmer-support record. Verify programme name, status and conditions before use.",
+    "keywords": [
+      "farmer",
+      "farmers",
+      "agriculture",
+      "crop",
+      "రైతు",
+      "వ్యవసాయం",
+      "किसान",
+      "कृषि"
+    ],
+    "eligibility": [
+      "Insert only conditions confirmed in current official guidelines."
+    ],
+    "documents": [
+      "Insert the current official document checklist."
+    ],
+    "steps": [
+      "Review official programme details.",
+      "Confirm whether applications are open.",
+      "Use the department's official channel."
+    ],
+    "official_url": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "Senior citizen assistance (demo record)",
+    "category": "Social welfare",
+    "description": "Illustrative senior-citizen assistance record. It does not represent a confirmed active benefit.",
+    "keywords": [
+      "senior",
+      "elderly",
+      "pension",
+      "old age",
+      "వృద్ధులు",
+      "పెన్షన్",
+      "बुजुर्ग",
+      "पेंशन"
+    ],
+    "eligibility": [
+      "Insert only verified conditions from the latest official guidelines."
+    ],
+    "documents": [
+      "Insert the official document checklist."
+    ],
+    "steps": [
+      "Identify the responsible department.",
+      "Check current rules and process.",
+      "Proceed through the official service channel."
+    ],
+    "official_url": "https://www.telangana.gov.in/"
+  }
+]
